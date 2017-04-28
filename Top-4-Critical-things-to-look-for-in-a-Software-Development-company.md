@@ -16,7 +16,7 @@ Evidently, outsourcing software development is a never-ending trend; hence there
 
 Always gather substantial information about the company such as – How skilled are the developers? What level of programming knowledge do they possess? What are their portfolios? Does the company have any experience in working in the same domain as yours? Most importantly, whether the company allows direct communication with developers for the ease of decoding?
 
-****2. Make sure its Value for Money! ****
+**2. Make sure its Value for Money!**
 
 It is very important for businesses like yours to analyze before investing in organizations, to ensure increase of 2x in ROI. Always make sure that the service provider is transparent with the costing. Companies should not compromise on the quality of the softwares for low prices. Always check for the hidden and additional costs.
 
